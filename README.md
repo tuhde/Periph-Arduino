@@ -57,12 +57,16 @@ Each chip exposes two classes:
 | ADS7828 | ADC/DAC | `chips/adc_dac/ADS7828.h` |
 | ADXL345 | Accelerometer | `chips/accelerometer/ADXL345.h` |
 | ADXL362 | Accelerometer | `chips/accelerometer/ADXL362.h` |
+| AHT10 | Environmental sensor | `chips/environmental/AHT10.h` |
+| AHT20 | Environmental sensor | `chips/environmental/AHT20.h` |
 | AHT21 | Environmental sensor | `chips/environmental/AHT21.h` |
 | AM2315 | Environmental sensor | `chips/environmental/AM2315.h` |
+| AM2320 | Environmental sensor | `chips/environmental/AM2320.h` |
 | APA102 | LED driver | `chips/led/APA102.h` |
 | Apds9930 | Light sensor | `chips/light/Apds9930.h` |
 | APDS9960 | Light sensor | `chips/light/APDS9960.h` |
 | AS5600 | Magnetometer | `chips/magnetometer/AS5600.h` |
+| As7262 | Color sensor | `chips/color/As7262.h` |
 | AT24C02N | Memory | `chips/memory/AT24C02N.h` |
 | AT24C64 | Memory | `chips/memory/AT24C64.h` |
 | AXP2101 | Power monitor | `chips/power/AXP2101.h` |
@@ -88,7 +92,12 @@ Each chip exposes two classes:
 | ENS160 | Gas sensor | `chips/gas/ENS160.h` |
 | ES8311 | ADC/DAC | `chips/adc_dac/ES8311.h` |
 | FXOS8700 | Accelerometer | `chips/accelerometer/FXOS8700.h` |
+| HDC1008 | Humidity sensor | `chips/humidity/HDC1008.h` |
+| HDC1080 | Humidity sensor | `chips/humidity/HDC1080.h` |
 | HMC5883L | Magnetometer | `chips/magnetometer/HMC5883L.h` |
+| HS30xx | Humidity sensor | `chips/humidity/HS30xx.h` |
+| HS40xx | Humidity sensor | `chips/humidity/HS40xx.h` |
+| HT16K33 | LED driver | `chips/led/HT16K33.h` |
 | HTU21DF | Humidity sensor | `chips/humidity/HTU21DF.h` |
 | HX710A | ADC/DAC | `chips/adc_dac/HX710A.h` |
 | HX710B | ADC/DAC | `chips/adc_dac/HX710B.h` |
@@ -97,14 +106,21 @@ Each chip exposes two classes:
 | ICM20948 | IMU | `chips/imu/ICM20948.h` |
 | INA219 | Power monitor | `chips/power/INA219.h` |
 | INA226 | Power monitor | `chips/power/INA226.h` |
+| INA260 | Power monitor | `chips/power/INA260.h` |
 | INA3221 | Power monitor | `chips/power/INA3221.h` |
+| Is31fl3731 | LED driver | `chips/led/Is31fl3731.h` |
 | L3G4200D | Gyroscope | `chips/gyroscope/L3G4200D.h` |
 | L3gd20h | Gyroscope | `chips/gyroscope/L3gd20h.h` |
+| LC709203F | Power monitor | `chips/power/LC709203F.h` |
 | LIS3DH | Accelerometer | `chips/accelerometer/LIS3DH.h` |
+| LM25066 | Power monitor | `chips/power/LM25066.h` |
 | LPS22DF | Pressure sensor | `chips/pressure/LPS22DF.h` |
+| Lps22hb | Pressure sensor | `chips/pressure/Lps22hb.h` |
 | LPS28DFW | Pressure sensor | `chips/pressure/LPS28DFW.h` |
 | Lps33hw | Pressure sensor | `chips/pressure/Lps33hw.h` |
 | LSM303 | Accelerometer | `chips/accelerometer/LSM303.h` |
+| LTC4151 | Power monitor | `chips/power/LTC4151.h` |
+| Max17048 | Power monitor | `chips/power/Max17048.h` |
 | MAX44009 | Light sensor | `chips/light/MAX44009.h` |
 | MB85RC | Memory | `chips/memory/MB85RC.h` |
 | MCP23008 | IO expander | `chips/io_expander/MCP23008.h` |
@@ -118,6 +134,7 @@ Each chip exposes two classes:
 | MCP9808 | Temperature sensor | `chips/temperature/MCP9808.h` |
 | MFRC522 | RFID/NFC | `chips/rfid/MFRC522.h` |
 | MMA8451Q | Accelerometer | `chips/accelerometer/MMA8451Q.h` |
+| MPL115A2 | Pressure sensor | `chips/pressure/MPL115A2.h` |
 | Mpr121 | Other | `chips/other/Mpr121.h` |
 | MPU6050 | IMU | `chips/imu/MPU6050.h` |
 | MPU9250 | IMU | `chips/imu/MPU9250.h` |
@@ -131,6 +148,7 @@ Each chip exposes two classes:
 | PCA9536 | IO expander | `chips/io_expander/PCA9536.h` |
 | PCA9539 | IO expander | `chips/io_expander/PCA9539.h` |
 | PCA9541 | Other | `chips/other/PCA9541.h` |
+| Pca9685 | LED driver | `chips/led/Pca9685.h` |
 | PCF85063A | RTC | `chips/rtc/PCF85063A.h` |
 | PCF8523 | RTC | `chips/rtc/PCF8523.h` |
 | PCF8574 | IO expander | `chips/io_expander/PCF8574.h` |
@@ -149,6 +167,7 @@ Each chip exposes two classes:
 | SK6812RGBW | LED driver | `chips/led/SK6812RGBW.h` |
 | SSD1305 | Display driver | `chips/display/SSD1305.h` |
 | SSD1306 | Display driver | `chips/display/SSD1306.h` |
+| TCA9554 | IO expander | `chips/io_expander/TCA9554.h` |
 | TMC2130 | Motor driver | `chips/motor/TMC2130.h` |
 | TMC2208 | Motor driver | `chips/motor/TMC2208.h` |
 | TMC2209 | Motor driver | `chips/motor/TMC2209.h` |

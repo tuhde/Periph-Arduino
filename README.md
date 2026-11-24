@@ -63,6 +63,7 @@ Each chip exposes two classes:
 | AM2315 | Environmental sensor | `chips/environmental/AM2315.h` |
 | AM2320 | Environmental sensor | `chips/environmental/AM2320.h` |
 | APA102 | LED driver | `chips/led/APA102.h` |
+| Apds9250 | Light sensor | `chips/light/Apds9250.h` |
 | Apds9930 | Light sensor | `chips/light/Apds9930.h` |
 | APDS9960 | Light sensor | `chips/light/APDS9960.h` |
 | AS5600 | Magnetometer | `chips/magnetometer/AS5600.h` |
@@ -70,10 +71,12 @@ Each chip exposes two classes:
 | AT24C02N | Memory | `chips/memory/AT24C02N.h` |
 | AT24C64 | Memory | `chips/memory/AT24C64.h` |
 | AXP2101 | Power monitor | `chips/power/AXP2101.h` |
+| Bh1750 | Light sensor | `chips/light/Bh1750.h` |
 | BMA150 | Accelerometer | `chips/accelerometer/BMA150.h` |
 | BMA180 | Accelerometer | `chips/accelerometer/BMA180.h` |
 | BME280 | Environmental sensor | `chips/environmental/BME280.h` |
 | BME680 | Environmental sensor | `chips/environmental/BME680.h` |
+| BME688 | Environmental sensor | `chips/environmental/BME688.h` |
 | BMP085 | Pressure sensor | `chips/pressure/BMP085.h` |
 | BMP180 | Pressure sensor | `chips/pressure/BMP180.h` |
 | BMP280 | Pressure sensor | `chips/pressure/BMP280.h` |
@@ -98,7 +101,9 @@ Each chip exposes two classes:
 | HS30xx | Humidity sensor | `chips/humidity/HS30xx.h` |
 | HS40xx | Humidity sensor | `chips/humidity/HS40xx.h` |
 | HT16K33 | LED driver | `chips/led/HT16K33.h` |
+| Hts221 | Humidity sensor | `chips/humidity/Hts221.h` |
 | HTU21DF | Humidity sensor | `chips/humidity/HTU21DF.h` |
+| Htu31d | Humidity sensor | `chips/humidity/Htu31d.h` |
 | HX710A | ADC/DAC | `chips/adc_dac/HX710A.h` |
 | HX710B | ADC/DAC | `chips/adc_dac/HX710B.h` |
 | HX711 | ADC/DAC | `chips/adc_dac/HX711.h` |
@@ -109,6 +114,7 @@ Each chip exposes two classes:
 | INA260 | Power monitor | `chips/power/INA260.h` |
 | INA3221 | Power monitor | `chips/power/INA3221.h` |
 | Is31fl3731 | LED driver | `chips/led/Is31fl3731.h` |
+| Isl29125 | Color sensor | `chips/color/Isl29125.h` |
 | L3G4200D | Gyroscope | `chips/gyroscope/L3G4200D.h` |
 | L3gd20h | Gyroscope | `chips/gyroscope/L3gd20h.h` |
 | LC709203F | Power monitor | `chips/power/LC709203F.h` |
@@ -135,10 +141,13 @@ Each chip exposes two classes:
 | MFRC522 | RFID/NFC | `chips/rfid/MFRC522.h` |
 | MMA8451Q | Accelerometer | `chips/accelerometer/MMA8451Q.h` |
 | MPL115A2 | Pressure sensor | `chips/pressure/MPL115A2.h` |
+| Mpl3115a2 | Pressure sensor | `chips/pressure/Mpl3115a2.h` |
 | Mpr121 | Other | `chips/other/Mpr121.h` |
 | MPU6050 | IMU | `chips/imu/MPU6050.h` |
 | MPU9250 | IMU | `chips/imu/MPU9250.h` |
 | MPU9255 | IMU | `chips/imu/MPU9255.h` |
+| Ms5607 | Pressure sensor | `chips/pressure/Ms5607.h` |
+| Ms5611 | Pressure sensor | `chips/pressure/Ms5611.h` |
 | MX25L12845E | Memory | `chips/memory/MX25L12845E.h` |
 | NEO6 | GNSS/GPS | `chips/gnss/NEO6.h` |
 | NeoPixelRGBBase | LED driver | `chips/led/NeoPixelRGBBase.h` |
@@ -160,9 +169,12 @@ Each chip exposes two classes:
 | QMI8658A | IMU | `chips/imu/QMI8658A.h` |
 | RDA5807M | Comms | `chips/comms/RDA5807M.h` |
 | RFM9x | Comms | `chips/comms/RFM9x.h` |
+| SAA1064 | LED driver | `chips/led/SAA1064.h` |
 | SD_SPI | Memory | `chips/memory/SD_SPI.h` |
 | SH1106 | Display driver | `chips/display/SH1106.h` |
 | SHT31 | Humidity sensor | `chips/humidity/SHT31.h` |
+| Shtc3 | Humidity sensor | `chips/humidity/Shtc3.h` |
+| Si1132 | Light sensor | `chips/light/Si1132.h` |
 | Si7021 | Humidity sensor | `chips/humidity/Si7021.h` |
 | SK6812RGBW | LED driver | `chips/led/SK6812RGBW.h` |
 | SSD1305 | Display driver | `chips/display/SSD1305.h` |

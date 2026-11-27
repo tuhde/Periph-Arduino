@@ -85,6 +85,7 @@ Each chip exposes two classes:
 | BNO055 | IMU | `chips/imu/BNO055.h` |
 | CAT24C512 | Memory | `chips/memory/CAT24C512.h` |
 | CAT5171 | ADC/DAC | `chips/adc_dac/CAT5171.h` |
+| Ccs811 | Gas sensor | `chips/gas/Ccs811.h` |
 | CS43L22 | ADC/DAC | `chips/adc_dac/CS43L22.h` |
 | DHT11 | Humidity sensor | `chips/humidity/DHT11.h` |
 | DRV2605 | Motor driver | `chips/motor/DRV2605.h` |
@@ -166,17 +167,22 @@ Each chip exposes two classes:
 | PCF8578 | Display driver | `chips/display/PCF8578.h` |
 | PCF8579 | Display driver | `chips/display/PCF8579.h` |
 | PCF8591 | ADC/DAC | `chips/adc_dac/PCF8591.h` |
+| Pn532 | RFID/NFC | `chips/rfid/Pn532.h` |
 | QMI8658A | IMU | `chips/imu/QMI8658A.h` |
 | RDA5807M | Comms | `chips/comms/RDA5807M.h` |
 | RFM9x | Comms | `chips/comms/RFM9x.h` |
+| Rrh46410 | Gas sensor | `chips/gas/Rrh46410.h` |
 | SAA1064 | LED driver | `chips/led/SAA1064.h` |
 | SD_SPI | Memory | `chips/memory/SD_SPI.h` |
 | SH1106 | Display driver | `chips/display/SH1106.h` |
 | SHT31 | Humidity sensor | `chips/humidity/SHT31.h` |
 | Shtc3 | Humidity sensor | `chips/humidity/Shtc3.h` |
 | Si1132 | Light sensor | `chips/light/Si1132.h` |
+| Si1133 | Light sensor | `chips/light/Si1133.h` |
+| Si1145 | Light sensor | `chips/light/Si1145.h` |
 | Si7021 | Humidity sensor | `chips/humidity/Si7021.h` |
 | SK6812RGBW | LED driver | `chips/led/SK6812RGBW.h` |
+| Spl06 | Pressure sensor | `chips/pressure/Spl06.h` |
 | SSD1305 | Display driver | `chips/display/SSD1305.h` |
 | SSD1306 | Display driver | `chips/display/SSD1306.h` |
 | TCA9554 | IO expander | `chips/io_expander/TCA9554.h` |

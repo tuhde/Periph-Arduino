@@ -83,6 +83,7 @@ Each chip exposes two classes:
 | BMP384 | Pressure sensor | `chips/pressure/BMP384.h` |
 | BMP581 | Pressure sensor | `chips/pressure/BMP581.h` |
 | BNO055 | IMU | `chips/imu/BNO055.h` |
+| BQ32000 | RTC | `chips/rtc/BQ32000.h` |
 | CAT24C512 | Memory | `chips/memory/CAT24C512.h` |
 | CAT5171 | ADC/DAC | `chips/adc_dac/CAT5171.h` |
 | Ccs811 | Gas sensor | `chips/gas/Ccs811.h` |
@@ -90,6 +91,8 @@ Each chip exposes two classes:
 | DHT11 | Humidity sensor | `chips/humidity/DHT11.h` |
 | DRV2605 | Motor driver | `chips/motor/DRV2605.h` |
 | DRV8830 | Motor driver | `chips/motor/DRV8830.h` |
+| Ds1307 | RTC | `chips/rtc/Ds1307.h` |
+| Ds1371 | RTC | `chips/rtc/Ds1371.h` |
 | DS1881 | ADC/DAC | `chips/adc_dac/DS1881.h` |
 | DS3231 | RTC | `chips/rtc/DS3231.h` |
 | DS3502 | ADC/DAC | `chips/adc_dac/DS3502.h` |
@@ -172,7 +175,10 @@ Each chip exposes two classes:
 | RDA5807M | Comms | `chips/comms/RDA5807M.h` |
 | RFM9x | Comms | `chips/comms/RFM9x.h` |
 | Rrh46410 | Gas sensor | `chips/gas/Rrh46410.h` |
+| Rrh62000 | Gas sensor | `chips/gas/Rrh62000.h` |
 | SAA1064 | LED driver | `chips/led/SAA1064.h` |
+| Scd30 | Gas sensor | `chips/gas/Scd30.h` |
+| Scd40 | Gas sensor | `chips/gas/Scd40.h` |
 | SD_SPI | Memory | `chips/memory/SD_SPI.h` |
 | SH1106 | Display driver | `chips/display/SH1106.h` |
 | SHT31 | Humidity sensor | `chips/humidity/SHT31.h` |
@@ -185,6 +191,7 @@ Each chip exposes two classes:
 | Spl06 | Pressure sensor | `chips/pressure/Spl06.h` |
 | SSD1305 | Display driver | `chips/display/SSD1305.h` |
 | SSD1306 | Display driver | `chips/display/SSD1306.h` |
+| St25dv | RFID/NFC | `chips/rfid/St25dv.h` |
 | TCA9554 | IO expander | `chips/io_expander/TCA9554.h` |
 | TMC2130 | Motor driver | `chips/motor/TMC2130.h` |
 | TMC2208 | Motor driver | `chips/motor/TMC2208.h` |
@@ -192,7 +199,11 @@ Each chip exposes two classes:
 | TMC5160 | Motor driver | `chips/motor/TMC5160.h` |
 | TMP102 | Temperature sensor | `chips/temperature/TMP102.h` |
 | TMP117 | Temperature sensor | `chips/temperature/TMP117.h` |
+| TSL2561 | Light sensor | `chips/light/TSL2561.h` |
+| Tsl2591 | Light sensor | `chips/light/Tsl2591.h` |
 | UC1611s | Display driver | `chips/display/UC1611s.h` |
+| Vcnl4040 | Light sensor | `chips/light/Vcnl4040.h` |
+| Vcnl4200 | Light sensor | `chips/light/Vcnl4200.h` |
 | VL53L0X | Time-of-flight | `chips/tof/VL53L0X.h` |
 | VL53L1X | Time-of-flight | `chips/tof/VL53L1X.h` |
 | VL6180X | Time-of-flight | `chips/tof/VL6180X.h` |

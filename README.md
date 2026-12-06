@@ -42,6 +42,7 @@ Each chip exposes two classes:
 |------|----------|--------|
 | 23X1024 | Memory | `chips/memory/23X1024.h` |
 | 24AA02UID | Memory | `chips/memory/24AA02UID.h` |
+| 47XXX | Memory | `chips/memory/47XXX.h` |
 | AD5243 | ADC/DAC | `chips/adc_dac/AD5243.h` |
 | AD5248 | ADC/DAC | `chips/adc_dac/AD5248.h` |
 | AD5251 | ADC/DAC | `chips/adc_dac/AD5251.h` |
@@ -60,6 +61,7 @@ Each chip exposes two classes:
 | AHT10 | Environmental sensor | `chips/environmental/AHT10.h` |
 | AHT20 | Environmental sensor | `chips/environmental/AHT20.h` |
 | AHT21 | Environmental sensor | `chips/environmental/AHT21.h` |
+| AK8975 | Magnetometer | `chips/magnetometer/AK8975.h` |
 | AM2315 | Environmental sensor | `chips/environmental/AM2315.h` |
 | AM2320 | Environmental sensor | `chips/environmental/AM2320.h` |
 | APA102 | LED driver | `chips/led/APA102.h` |
@@ -84,6 +86,7 @@ Each chip exposes two classes:
 | BMP581 | Pressure sensor | `chips/pressure/BMP581.h` |
 | BNO055 | IMU | `chips/imu/BNO055.h` |
 | BQ32000 | RTC | `chips/rtc/BQ32000.h` |
+| BU9796 | Display driver | `chips/display/BU9796.h` |
 | CAT24C512 | Memory | `chips/memory/CAT24C512.h` |
 | CAT5171 | ADC/DAC | `chips/adc_dac/CAT5171.h` |
 | Ccs811 | Gas sensor | `chips/gas/Ccs811.h` |
@@ -98,6 +101,7 @@ Each chip exposes two classes:
 | DS3502 | ADC/DAC | `chips/adc_dac/DS3502.h` |
 | ENS160 | Gas sensor | `chips/gas/ENS160.h` |
 | ES8311 | ADC/DAC | `chips/adc_dac/ES8311.h` |
+| FXAS21002C | Gyroscope | `chips/gyroscope/FXAS21002C.h` |
 | FXOS8700 | Accelerometer | `chips/accelerometer/FXOS8700.h` |
 | HDC1008 | Humidity sensor | `chips/humidity/HDC1008.h` |
 | HDC1080 | Humidity sensor | `chips/humidity/HDC1080.h` |
@@ -119,18 +123,23 @@ Each chip exposes two classes:
 | INA3221 | Power monitor | `chips/power/INA3221.h` |
 | Is31fl3731 | LED driver | `chips/led/Is31fl3731.h` |
 | Isl29125 | Color sensor | `chips/color/Isl29125.h` |
+| IST8310 | Magnetometer | `chips/magnetometer/IST8310.h` |
+| ITG3200 | Gyroscope | `chips/gyroscope/ITG3200.h` |
 | L3G4200D | Gyroscope | `chips/gyroscope/L3G4200D.h` |
 | L3gd20h | Gyroscope | `chips/gyroscope/L3gd20h.h` |
 | LC709203F | Power monitor | `chips/power/LC709203F.h` |
 | LIS3DH | Accelerometer | `chips/accelerometer/LIS3DH.h` |
 | LM25066 | Power monitor | `chips/power/LM25066.h` |
+| LM75B | Temperature sensor | `chips/temperature/LM75B.h` |
 | LPS22DF | Pressure sensor | `chips/pressure/LPS22DF.h` |
 | Lps22hb | Pressure sensor | `chips/pressure/Lps22hb.h` |
 | LPS28DFW | Pressure sensor | `chips/pressure/LPS28DFW.h` |
 | Lps33hw | Pressure sensor | `chips/pressure/Lps33hw.h` |
 | LSM303 | Accelerometer | `chips/accelerometer/LSM303.h` |
 | LTC4151 | Power monitor | `chips/power/LTC4151.h` |
+| MAG3110 | Magnetometer | `chips/magnetometer/MAG3110.h` |
 | Max17048 | Power monitor | `chips/power/Max17048.h` |
+| Max31341 | RTC | `chips/rtc/Max31341.h` |
 | MAX44009 | Light sensor | `chips/light/MAX44009.h` |
 | MB85RC | Memory | `chips/memory/MB85RC.h` |
 | MCP23008 | IO expander | `chips/io_expander/MCP23008.h` |
@@ -141,8 +150,12 @@ Each chip exposes two classes:
 | MCP4728 | ADC/DAC | `chips/adc_dac/MCP4728.h` |
 | MCP4XXX | ADC/DAC | `chips/adc_dac/MCP4XXX.h` |
 | MCP4XXXParts | ADC/DAC | `chips/adc_dac/MCP4XXXParts.h` |
+| MCP7940N | RTC | `chips/rtc/MCP7940N.h` |
 | MCP9808 | Temperature sensor | `chips/temperature/MCP9808.h` |
 | MFRC522 | RFID/NFC | `chips/rfid/MFRC522.h` |
+| MLX90614 | Temperature sensor | `chips/temperature/MLX90614.h` |
+| Mlx90632 | Temperature sensor | `chips/temperature/Mlx90632.h` |
+| Mlx90640 | Temperature sensor | `chips/temperature/Mlx90640.h` |
 | MMA8451Q | Accelerometer | `chips/accelerometer/MMA8451Q.h` |
 | MPL115A2 | Pressure sensor | `chips/pressure/MPL115A2.h` |
 | Mpl3115a2 | Pressure sensor | `chips/pressure/Mpl3115a2.h` |
@@ -162,11 +175,16 @@ Each chip exposes two classes:
 | PCA9539 | IO expander | `chips/io_expander/PCA9539.h` |
 | PCA9541 | Other | `chips/other/PCA9541.h` |
 | Pca9685 | LED driver | `chips/led/Pca9685.h` |
+| PCF2116 | Display driver | `chips/display/PCF2116.h` |
 | PCF85063A | RTC | `chips/rtc/PCF85063A.h` |
 | PCF8523 | RTC | `chips/rtc/PCF8523.h` |
+| PCF8563 | RTC | `chips/rtc/PCF8563.h` |
+| PCF8566 | Display driver | `chips/display/PCF8566.h` |
+| PCF8573 | RTC | `chips/rtc/PCF8573.h` |
 | PCF8574 | IO expander | `chips/io_expander/PCF8574.h` |
 | PCF8575 | IO expander | `chips/io_expander/PCF8575.h` |
 | PCF8576 | Display driver | `chips/display/PCF8576.h` |
+| PCF8577C | Display driver | `chips/display/PCF8577C.h` |
 | PCF8578 | Display driver | `chips/display/PCF8578.h` |
 | PCF8579 | Display driver | `chips/display/PCF8579.h` |
 | PCF8591 | ADC/DAC | `chips/adc_dac/PCF8591.h` |
@@ -179,7 +197,10 @@ Each chip exposes two classes:
 | SAA1064 | LED driver | `chips/led/SAA1064.h` |
 | Scd30 | Gas sensor | `chips/gas/Scd30.h` |
 | Scd40 | Gas sensor | `chips/gas/Scd40.h` |
+| Scd41 | Gas sensor | `chips/gas/Scd41.h` |
 | SD_SPI | Memory | `chips/memory/SD_SPI.h` |
+| Sgp30 | Gas sensor | `chips/gas/Sgp30.h` |
+| Sgp40 | Gas sensor | `chips/gas/Sgp40.h` |
 | SH1106 | Display driver | `chips/display/SH1106.h` |
 | SHT31 | Humidity sensor | `chips/humidity/SHT31.h` |
 | Shtc3 | Humidity sensor | `chips/humidity/Shtc3.h` |
@@ -189,14 +210,18 @@ Each chip exposes two classes:
 | Si7021 | Humidity sensor | `chips/humidity/Si7021.h` |
 | SK6812RGBW | LED driver | `chips/led/SK6812RGBW.h` |
 | Spl06 | Pressure sensor | `chips/pressure/Spl06.h` |
+| Sps30 | Gas sensor | `chips/gas/Sps30.h` |
 | SSD1305 | Display driver | `chips/display/SSD1305.h` |
 | SSD1306 | Display driver | `chips/display/SSD1306.h` |
 | St25dv | RFID/NFC | `chips/rfid/St25dv.h` |
+| STDS75 | Temperature sensor | `chips/temperature/STDS75.h` |
 | TCA9554 | IO expander | `chips/io_expander/TCA9554.h` |
+| TEA5767 | Comms | `chips/comms/TEA5767.h` |
 | TMC2130 | Motor driver | `chips/motor/TMC2130.h` |
 | TMC2208 | Motor driver | `chips/motor/TMC2208.h` |
 | TMC2209 | Motor driver | `chips/motor/TMC2209.h` |
 | TMC5160 | Motor driver | `chips/motor/TMC5160.h` |
+| TMP007 | Temperature sensor | `chips/temperature/TMP007.h` |
 | TMP102 | Temperature sensor | `chips/temperature/TMP102.h` |
 | TMP117 | Temperature sensor | `chips/temperature/TMP117.h` |
 | TSL2561 | Light sensor | `chips/light/TSL2561.h` |
@@ -204,6 +229,9 @@ Each chip exposes two classes:
 | UC1611s | Display driver | `chips/display/UC1611s.h` |
 | Vcnl4040 | Light sensor | `chips/light/Vcnl4040.h` |
 | Vcnl4200 | Light sensor | `chips/light/Vcnl4200.h` |
+| Veml6070 | Light sensor | `chips/light/Veml6070.h` |
+| Veml6075 | Light sensor | `chips/light/Veml6075.h` |
+| Veml7700 | Light sensor | `chips/light/Veml7700.h` |
 | VL53L0X | Time-of-flight | `chips/tof/VL53L0X.h` |
 | VL53L1X | Time-of-flight | `chips/tof/VL53L1X.h` |
 | VL6180X | Time-of-flight | `chips/tof/VL6180X.h` |

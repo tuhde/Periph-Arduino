@@ -112,6 +112,7 @@ Each chip exposes two classes:
 | Hts221 | Humidity sensor | `chips/humidity/Hts221.h` |
 | HTU21DF | Humidity sensor | `chips/humidity/HTU21DF.h` |
 | Htu31d | Humidity sensor | `chips/humidity/Htu31d.h` |
+| HUB75Panel | LED driver | `chips/led/HUB75Panel.h` |
 | HX710A | ADC/DAC | `chips/adc_dac/HX710A.h` |
 | HX710B | ADC/DAC | `chips/adc_dac/HX710B.h` |
 | HX711 | ADC/DAC | `chips/adc_dac/HX711.h` |
@@ -136,6 +137,7 @@ Each chip exposes two classes:
 | LPS28DFW | Pressure sensor | `chips/pressure/LPS28DFW.h` |
 | Lps33hw | Pressure sensor | `chips/pressure/Lps33hw.h` |
 | LSM303 | Accelerometer | `chips/accelerometer/LSM303.h` |
+| LSM6DSL | IMU | `chips/imu/LSM6DSL.h` |
 | LTC4151 | Power monitor | `chips/power/LTC4151.h` |
 | MAG3110 | Magnetometer | `chips/magnetometer/MAG3110.h` |
 | Max17048 | Power monitor | `chips/power/Max17048.h` |
@@ -202,6 +204,7 @@ Each chip exposes two classes:
 | Sgp30 | Gas sensor | `chips/gas/Sgp30.h` |
 | Sgp40 | Gas sensor | `chips/gas/Sgp40.h` |
 | SH1106 | Display driver | `chips/display/SH1106.h` |
+| SH1107 | Display driver | `chips/display/SH1107.h` |
 | SHT31 | Humidity sensor | `chips/humidity/SHT31.h` |
 | Shtc3 | Humidity sensor | `chips/humidity/Shtc3.h` |
 | Si1132 | Light sensor | `chips/light/Si1132.h` |
@@ -213,6 +216,10 @@ Each chip exposes two classes:
 | Sps30 | Gas sensor | `chips/gas/Sps30.h` |
 | SSD1305 | Display driver | `chips/display/SSD1305.h` |
 | SSD1306 | Display driver | `chips/display/SSD1306.h` |
+| SSD1309 | Display driver | `chips/display/SSD1309.h` |
+| SSD1312 | Display driver | `chips/display/SSD1312.h` |
+| SSD1315 | Display driver | `chips/display/SSD1315.h` |
+| SSD1327 | Display driver | `chips/display/SSD1327.h` |
 | St25dv | RFID/NFC | `chips/rfid/St25dv.h` |
 | STDS75 | Temperature sensor | `chips/temperature/STDS75.h` |
 | TCA9554 | IO expander | `chips/io_expander/TCA9554.h` |
